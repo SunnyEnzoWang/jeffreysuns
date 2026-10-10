@@ -255,10 +255,12 @@ const CONTENT = {
       ]
     }
   },
+  // 媒体报道 —— 与博物馆站同一份数据(tag: jeffrey),2026-10-10 逐篇核过。新的一条加在 items 最前面。
+  press: {"en": {"eyebrow": "Press", "number": "09 / Press", "heading": "In the <em>press</em>.", "lede": "Newest first. Links go to the original publications; the summaries are ours.", "items": [{"date": "2026.10.09", "outlet": "Xinhua News Agency", "langLabel": "In Chinese", "title": "从一顶帽子出发，讲述中西文化交融之美", "url": "https://h.xinhuaxmt.com/vh512/share/13321356?docid=13321356&newstype=1001&d=1352891&channel=weixin", "note": "Jeffrey Sun’s 101 Hats and his English translation of the Daodejing, Dao, the Greatest Gift, had their European launch in Paris, with Stephen Jones among the guests; the museum presented collection certificates to the designers who attended.", "by": "Wu Aoxue, Xinhua, Paris", "lang": "zh"}, {"date": "2026.10.09", "outlet": "China Daily", "langLabel": "In English", "title": "Nantong museum launches fund for hat design and craftsmanship", "url": "https://www.chinadaily.com.cn/a/202610/09/WS6ac8b469e4b06d4aa0561f1f.html", "note": "During Paris Fashion Week the museum launched the World Headwear Fund at the Hôtel du Louvre to support original hat design and traditional craft, alongside 101 Hats, with prefaces by Stephen Jones, Elly Stemerdink and Roger Tredre, and an English Daodejing.", "by": "Zhang Chenxu", "lang": "en"}, {"date": "2026.09.21", "outlet": "Yangtse Evening Post", "langLabel": "In Chinese", "title": "以帽为媒赋能产业升级 第五届“920帽饰嘉年华”在南通启幕", "url": "https://www.yzwb.net/news/jiangsu/202609/t20260921_395205.html", "note": "The fifth edition opened on 20 September at the Hat Creative Park in Nantong, with the 101 heritage-crown project, the global release of 101 HATS and a new fund for talent and original design.", "by": "Zhu Yayun", "lang": "zh"}, {"date": "2024.06.07", "outlet": "jschina.com.cn", "langLabel": "In Chinese", "title": "博物知旅·馆长说 | 南通富美帽饰博物馆孙建华：做收藏是为了更好传承优秀传统文化", "url": "https://tour.jschina.com.cn/lyzx/202406/t20240607_3417304.shtml", "note": "An interview with the founder on how his collecting began and why he built a museum of hats.", "by": "He Xiaoliang, Xu Yanmei", "lang": "zh"}]}, "zh": {"eyebrow": "报道", "number": "09 / 报道", "heading": "媒体<em>报道</em>。", "lede": "按时间倒序。链接指向原发媒体；摘要为转述，以原文为准。", "items": [{"date": "2026.10.09", "outlet": "新华社", "langLabel": "中文", "title": "从一顶帽子出发，讲述中西文化交融之美", "url": "https://h.xinhuaxmt.com/vh512/share/13321356?docid=13321356&newstype=1001&d=1352891&channel=weixin", "note": "孙建华的《101 Hats》与《道德经》英译本《Dao, the Greatest Gift》在巴黎欧洲首发，斯蒂芬·琼斯等出席；馆方向到场的国际设计师颁发馆藏收藏证书。", "by": "记者 吴傲雪 · 新华社巴黎电", "lang": "zh"}, {"date": "2026.10.09", "outlet": "中国日报网", "langLabel": "英文", "title": "Nantong museum launches fund for hat design and craftsmanship", "url": "https://www.chinadaily.com.cn/a/202610/09/WS6ac8b469e4b06d4aa0561f1f.html", "note": "巴黎时装周期间，博物馆在卢浮宫酒店发布 World Headwear Fund，支持原创帽饰设计与传统工艺；同场发布《101 Hats》与《道德经》英译本，Stephen Jones、Elly Stemerdink、Roger Tredre 为《101 Hats》作序。", "by": "Zhang Chenxu", "lang": "en"}, {"date": "2026.09.21", "outlet": "扬子晚报 · 紫牛新闻", "langLabel": "中文", "title": "以帽为媒赋能产业升级 第五届“920帽饰嘉年华”在南通启幕", "url": "https://www.yzwb.net/news/jiangsu/202609/t20260921_395205.html", "note": "9 月 20 日，第五届在南通帽饰文创园开幕：发布「101非遗华冠」项目，全球首发《101 HATS》，并宣布设立支持人才与原创设计的基金。", "by": "记者 朱亚运", "lang": "zh"}, {"date": "2024.06.07", "outlet": "中国江苏网", "langLabel": "中文", "title": "博物知旅·馆长说 | 南通富美帽饰博物馆孙建华：做收藏是为了更好传承优秀传统文化", "url": "https://tour.jschina.com.cn/lyzx/202406/t20240607_3417304.shtml", "note": "馆长访谈：收藏从何开始，为什么要建一座帽饰博物馆。", "by": "贺晓亮 徐艳梅", "lang": "zh"}]}},
   contact: {
     en: {
       eyebrow: 'Contact',
-      number: '09 / Contact',
+      number: '10 / Contact',
       heading: 'Let us leave the world something <em>special</em>, and meaningful — <a href="mailto:Jeffrey@hattershub.com">together</a>.',
       cols: [
         { head: 'Studio', body: 'Foremost Hat Park<br/>Nantong, Jiangsu<br/>China' },
@@ -271,7 +273,7 @@ const CONTENT = {
     },
     zh: {
       eyebrow: '联系',
-      number: '09 / 联系',
+      number: '10 / 联系',
       heading: '愿与你<em>一起</em>，留给世界一些特别的、有意义的东西——<a href="mailto:Jeffrey@hattershub.com">来信</a>。',
       cols: [
         { head: '工作室', body: '南通帽饰文创园<br/>江苏南通<br/>中国' },

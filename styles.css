@@ -2439,3 +2439,20 @@ section {
   .festival-grid { grid-template-columns: 1fr; gap: 28px; }
   .festival-num { font-size: clamp(96px, 28vw, 160px); }
 }
+
+/* ---------- 媒体报道 ---------- */
+.press { padding: clamp(72px, 10vw, 120px) 0; }
+.press-lede { font-family: var(--serif); font-size: clamp(17px, 1.4vw, 20px); color: rgba(14,14,16,0.7); max-width: 56ch; margin: 0 0 28px; }
+.press-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.press-item { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 8px clamp(24px, 4vw, 48px); padding: 22px 0; border-bottom: 1px solid var(--line); }
+.press-meta { display: flex; flex-direction: column; gap: 6px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.16em; color: rgba(14,14,16,0.55); text-transform: uppercase; }
+.press-lang { color: var(--accent); }
+.press-outlet { font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(14,14,16,0.6); margin-bottom: 6px; }
+.press-title { font-family: var(--serif); font-size: clamp(20px, 2vw, 28px); line-height: 1.25; color: var(--ink); text-decoration: none; overflow-wrap: anywhere; }
+.press-title:hover { color: var(--accent); }
+.press-note { font-family: var(--sans); font-size: 14.5px; line-height: 1.65; color: rgba(14,14,16,0.75); margin: 10px 0 0; max-width: 64ch; }
+.press-by { margin-top: 8px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; color: rgba(14,14,16,0.5); }
+@media (max-width: 760px) {
+  .press-item { grid-template-columns: minmax(0, 1fr); }
+  .press-meta { flex-direction: row; gap: 12px; }
+}

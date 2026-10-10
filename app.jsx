@@ -59,6 +59,7 @@ function App() {
       <Feature lang={lang} />
       <Photography lang={lang} />
       <Industry lang={lang} />
+      <Press lang={lang} />
       <Contact lang={lang} />
       <Lightbox open={!!lbItem} item={lbItem} onClose={() => setLbItem(null)} />
 

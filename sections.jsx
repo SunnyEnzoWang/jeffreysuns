@@ -936,4 +936,31 @@ function Festival({ lang }) {
     </section>);
 }
 
-Object.assign(window, { Nav, Hero, About, Festival, Feature, Works, Philosophy, Books, Photography, Industry, Contact });
+
+// ── 媒体报道 ─────────────────────────────────────────────
+function Press({ lang }) {
+  const p = CONTENT.press[lang];
+  return (
+    <section id="press" className="press" data-screen-label="Press">
+      <div className="container">
+        <SectionHead number={p.number} eyebrow={p.eyebrow} headingHtml={p.heading} />
+        <p className="press-lede">{p.lede}</p>
+        <ol className="press-list">
+          {p.items.map(it => (
+            <li className="press-item" key={it.url}>
+              <div className="press-meta"><span>{it.date}</span><span className="press-lang">{it.langLabel}</span></div>
+              <div className="press-body">
+                <div className="press-outlet">{it.outlet}</div>
+                <a className="press-title" href={it.url} target="_blank" rel="noopener noreferrer" lang={it.lang === 'zh' ? 'zh-CN' : 'en'}>
+                  {it.title}<span aria-hidden="true"> ↗</span>
+                </a>
+                <p className="press-note">{it.note}</p>
+                {it.by && <div className="press-by">{it.by}</div>}
+              </div>
+            </li>))}
+        </ol>
+      </div>
+    </section>);
+}
+
+Object.assign(window, { Nav, Hero, About, Festival, Feature, Works, Philosophy, Books, Photography, Industry, Press, Contact });
