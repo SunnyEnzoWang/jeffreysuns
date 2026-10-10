@@ -572,8 +572,9 @@ function Books({ lang }) {
               <span>{b.forthcoming.eyebrow}</span>
             </div>
             <div className="dao-kicker">{b.forthcoming.kicker}</div>
-            <h3 className="dao-title">{b.forthcoming.title}</h3>
+            <h3 className="dao-title">{b.forthcoming.title}{b.forthcoming.title2 && <> <span className="dao-title-2">{b.forthcoming.title2}</span></>}</h3>
             <div className="dao-subtitle">{b.forthcoming.subtitle}</div>
+            {b.forthcoming.launch && <div className="po-source dao-launch">{b.forthcoming.launch}</div>}
             {(Array.isArray(b.forthcoming.body) ? b.forthcoming.body : [b.forthcoming.body]).map((para, j) => <p className="dao-body" key={j}>{para}</p>)}
             {b.forthcoming.source && <div className="po-source dao-source">{b.forthcoming.source}</div>}
             <ul className="dao-lines">
@@ -589,7 +590,7 @@ function Books({ lang }) {
           <div className="dao-right">
             <div className="dao-cover">
               <div className="dao-cover-inner">
-                <span className="dao-cover-eyebrow">{lang === 'en' ? 'Dao De Jing · Forthcoming' : '道德经 · 即将面世'}</span>
+                <span className="dao-cover-eyebrow">{b.forthcoming.coverEyebrow}</span>
                 <div className="dao-cover-art" role="img" aria-label="Dao calligraphy">
                   <svg className="dao-art-svg" viewBox="0 0 750 700" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
                     <defs>
@@ -609,7 +610,6 @@ function Books({ lang }) {
                 </div>
               </div>
             </div>
-            <span className="dao-caption">— Cover study · Forthcoming</span>
           </div>
         </div>
 
@@ -884,22 +884,9 @@ function Contact({ lang }) {
 }
 
 
-// ── 920 中国帽子节:预热 ────────────────────────────────────
-// 倒计时按北京时间算日历天数:把「现在」拨到东八区再取年月日
-function daysUntilBeijing(iso) {
-  const bj = new Date(Date.now() + 8 * 3600e3);
-  const today = Date.UTC(bj.getUTCFullYear(), bj.getUTCMonth(), bj.getUTCDate());
-  const [y, m, d] = iso.split('-').map(Number);
-  return Math.round((Date.UTC(y, m - 1, d) - today) / 86400e3);
-}
-
+// ── 920:第五届回顾(2026-10-10 起取代倒计时;旧倒计时见 git 历史 f23154f) ──────
 function Festival({ lang }) {
   const f = CONTENT.festival[lang];
-  const [days, setDays] = React.useState(() => daysUntilBeijing(f.dateISO));
-  React.useEffect(() => {
-    const t = setInterval(() => setDays(daysUntilBeijing(f.dateISO)), 60e3);
-    return () => clearInterval(t);
-  }, [f.dateISO]);
   return (
     <section id="festival" className="festival" data-screen-label="920">
       <div className="festival-bg" aria-hidden="true">
@@ -911,11 +898,7 @@ function Festival({ lang }) {
           <div className="festival-num reveal" aria-hidden="true">920</div>
           <div className="festival-main reveal">
             <div className="festival-date">{f.dateLine}</div>
-            <div className="festival-count" aria-live="polite">
-              {days > 0
-                ? <><span className="n">{days}</span><span className="l">{f.countLabel}</span></>
-                : <span className="l big">{days === 0 ? f.today : f.past}</span>}
-            </div>
+            <div className="festival-count"><span className="l big">{f.status}</span></div>
             <p className="festival-lead"><strong>{f.runin}</strong> {f.lead}</p>
             <blockquote className="festival-quote">{f.quote}<cite>{f.quoteBy}</cite></blockquote>
           </div>

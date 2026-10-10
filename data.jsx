@@ -76,17 +76,18 @@ const CONTENT = {
   //  · 四届(2014/2015/2018/2023)= 孙董 2023 年访谈原话「我们公司…2014、2015、2018和2023年主办了四届“中国帽子节”」;
   //    2026 年《凤凰艺术》报道亦作「主办四届」
   //  · 引言 = 《管理者文集》孙董原文
-  //  · 2026 年 9 月 20 日 = 本届日期;「第五届」与「南通」= 2026-09-05 王晨锡确认。主题、场地、嘉宾以官方公布为准,站上不写
+  //  · 第五届(2026-09-20)= 扬子晚报 · 紫牛新闻 2026-09-21:名称「920帽饰嘉年华」(2026-10-10 用户定:本届用此名,前四届仍称中国帽子节)、
+  //    南通帽饰文创园、「101非遗华冠」、《101 HATS》全球首发、世界帽饰基金;巴黎 = 新华社 / 中国日报 2026-10-09(均未写具体日期,只写「巴黎时装周期间」)
+  //  · 英文名 920 Hat Carnival 是站上译名,未见官方英文名
   festival: {
     en: {
       eyebrow: 'Festival',
       number: '02 / 920',
-      heading: '920 <em>China Hat Festival</em>',
-      dateISO: '2026-09-20',
-      dateLine: 'Fifth edition · Sunday, 20 September 2026 · Nantong',
-      countLabel: 'days to go', today: 'It is today.', past: 'Held on 20 September 2026',
+      heading: '920 <em>Hat Carnival</em>',
+      dateLine: 'Fifth edition · Sunday, 20 September 2026 · Hat Creative Park, Nantong',
+      status: 'Looking back',
       runin: '9 · 20.',
-      lead: 'The date Jeffrey Sun set aside for hats. He initiated the first China Hat Festival in 2014 and staged it again in 2015, 2018 and 2023 — designers, makers and people who simply love wearing hats, gathered for the hat. In 2026 the fifth edition returns to Nantong.',
+      lead: 'The date Jeffrey Sun set aside for hats. He initiated the first China Hat Festival in 2014 and staged it again in 2015, 2018 and 2023. On 20 September 2026 the fifth edition opened in Nantong as the 920 Hat Carnival: the 101 Heritage Crowns project was unveiled, 101 HATS was released worldwide, and a World Headwear Fund was launched to support talent and original design. During Paris Fashion Week the fund was presented at the Hôtel du Louvre, where 101 Hats and his English Daodejing, Dao, the Greatest Gift, had their European launch.',
       quote: '“We hold the 920 Hat Festival to bring together people who love beauty and love hats — and they will bring more hat-lovers with them. A single spark can start a prairie fire.”',
       quoteBy: '— Jeffrey Sun, Collected Writings for Managers',
       histHead: 'Editions',
@@ -95,9 +96,9 @@ const CONTENT = {
         { y: '2015', t: 'Second edition' },
         { y: '2018', t: 'Third edition' },
         { y: '2023', t: 'Fourth edition' },
-        { y: '2026', t: 'Fifth edition · 20 September, Nantong · programme to be announced', now: true }
+        { y: '2026', t: 'Fifth edition · 920 Hat Carnival · 20 September, Nantong', now: true }
       ],
-      note: 'Programme, venue and guests will be announced here and at foremosthatmuseum.org. Enquiries: <a href="mailto:Jeffrey@hattershub.com">Jeffrey@hattershub.com</a>',
+      note: 'From the Yangtse Evening Post (21 September 2026), Xinhua and China Daily (9 October 2026) — see Press below. Enquiries: <a href="mailto:Jeffrey@hattershub.com">Jeffrey@hattershub.com</a>',
       cta: 'Foremost Hat Museum · 920',
       ctaHref: 'https://foremosthatmuseum.org/festival',
       photoCap: 'The fourth China Hat Festival · 2023',
@@ -106,12 +107,11 @@ const CONTENT = {
     zh: {
       eyebrow: '节日',
       number: '02 / 920',
-      heading: '920 <em>中国帽子节</em>',
-      dateISO: '2026-09-20',
-      dateLine: '第五届 · 2026 年 9 月 20 日 · 周日 · 南通',
-      countLabel: '天后', today: '就是今天。', past: '已于 2026 年 9 月 20 日举行',
+      heading: '920 <em>帽饰嘉年华</em>',
+      dateLine: '第五届 · 2026 年 9 月 20 日 · 周日 · 南通帽饰文创园',
+      status: '回顾',
       runin: '九 · 二〇。',
-      lead: '孙建华为帽子留出的日子。2014 年他发起首届「中国帽子节」，此后于 2015、2018、2023 年再办三届——设计师、匠人和爱戴帽子的人，为一顶帽子聚在一起。2026 年，第五届在南通举行。',
+      lead: '孙建华为帽子留出的日子。2014 年他发起首届「中国帽子节」，此后于 2015、2018、2023 年再办三届。2026 年 9 月 20 日，第五届以「920帽饰嘉年华」之名在南通开幕：「101非遗华冠」项目揭幕，《101 HATS》全球首发，世界帽饰基金启动，扶持人才与原创设计。巴黎时装周期间，基金在巴黎卢浮宫酒店发布，《101 Hats》与他的《道德经》英译本《Dao, the Greatest Gift》同场欧洲首发。',
       quote: '「我们举办 920 帽子节，把一批爱美爱帽的人集聚在一起，而这些人会带来更多的爱帽之人，星星之火可以燎原。」',
       quoteBy: '—— 孙建华，《管理者文集》',
       histHead: '历届',
@@ -120,10 +120,10 @@ const CONTENT = {
         { y: '2015', t: '第二届' },
         { y: '2018', t: '第三届' },
         { y: '2023', t: '第四届' },
-        { y: '2026', t: '第五届 · 9 月 20 日 · 南通 · 详情即将公布', now: true }
+        { y: '2026', t: '第五届 · 920帽饰嘉年华 · 9 月 20 日 · 南通', now: true }
       ],
-      note: '主题、场地与嘉宾将在此处与 foremosthatmuseum.org 公布。联络：<a href="mailto:Jeffrey@hattershub.com">Jeffrey@hattershub.com</a>',
-      cta: '富美帽饰博物馆 · 920 专页',
+      note: '据扬子晚报（2026 年 9 月 21 日）、新华社与中国日报（2026 年 10 月 9 日）报道，原文见下方「报道」。联络：<a href="mailto:Jeffrey@hattershub.com">Jeffrey@hattershub.com</a>',
+      cta: '富美帽饰博物馆 · 920 回顾',
       ctaHref: 'https://foremosthatmuseum.org/festival',
       photoCap: '第四届中国帽子节现场 · 2023',
       initiator: '发起人 · 孙建华（帽子哥）'
@@ -293,16 +293,26 @@ const CONTENT = {
   //  · 书目与英文名取自《顶尚风华》书内作者简介页
   //  · 「道之钥」两句取自他《道德经》译本第 33 章
   //  · 出版社/页数/装帧/章节目录原为示意性内容,已删除 —— 未核实的一律不写
+  //  · 《101 Hats》(2026-10-10 加):书名 / 副题 / ISBN 9781788843812 / ACC Art Books / 书目页出版日 2027-02-02 / 收藏理念与 2023 年起征集、历时近两年
+  //    = ACC Art Books 书目页 accartbooks.com/uk/book/101-hats/;封面 = 同页官方封面图(封面印 Nantong Foremost Hat Museum · Organiser Jeffrey Sun · Foreword by Stephen Jones);
+  //    20 国 72 位设计师、三位作序、13 位到场获收藏证书 = 中国日报 2026-10-09(新华社同作 20 国 72 位;扬子晚报作「百余位」,不采);9/20 全球首发 = 扬子晚报 2026-09-21
+  //  · 《道德经》英译(forthcoming 块)2026-10-10 改为已出版:书名《Dao, the Greatest Gift（道——至上之礼）》= 新华社 2026-10-09;
+  //    巴黎时装周期间欧洲首发 = 新华社 / 中国日报 2026-10-09(两篇都没写具体日期)。出版社未见报道,不写
   books: {
     en: {
       eyebrow: 'Published Works',
       number: '03 / Books',
       heading: 'A library of <em>headwear</em> aesthetics.',
-      legend: 'Seven volumes written or edited, and two classical texts carried into English — from the highlands of Ecuador to the philosophy of the brim.',
+      legend: 'Eight volumes written, edited or organised, and two classical texts carried into English — from the highlands of Ecuador to the philosophy of the brim.',
       backLabel: 'Back',
       seriesLabel: 'Books',
       chaptersLabel: 'Contents',
       items: [
+        { t: '101 Hats', sub: 'The Best in Modern Millinery', meta: 'Organised by Jeffrey Sun · Nantong Foremost Hat Museum', src: 'assets/books/101hats.webp', publisher: 'ACC Art Books · ISBN 9781788843812',
+          tagline: '101 hats by 72 designers from 20 countries.',
+          body: ['Collecting, for Jeffrey Sun, is not only about keeping the past but about gathering the designs of the present for the future. In 2023 he set out to bring together 101 creations by milliners working today; with the support of Stephen Jones and many others, the book was completed after nearly two years. It gathers work by 72 designers from 20 countries, with prefaces by Stephen Jones, Elly Stemerdink of The Hat Magazine and Roger Tredre of Central Saint Martins.',
+                 'It was first released at the fifth 920 Hat Carnival in Nantong on 20 September 2026, and launched in Europe in Paris during Paris Fashion Week, where thirteen of its designers received collection certificates from the Foremost Hat Museum.'],
+          source: 'From the publisher’s description (ACC Art Books, listed for 2 February 2027) and reports by the Yangtse Evening Post (21 September 2026), Xinhua and China Daily (9 October 2026)' },
         { t: 'Unveiling Crowned Elegance', sub: '《顶尚风华》', meta: 'Edited by Jeffrey Sun', src: 'assets/books/dingshang.jpg', year: '2023',
           tagline: 'Hat marks the beginning of human civilisation.',
           body: ['“Ding Shang Feng Hua” — four characters with a deep meaning. Ding is the utmost, the highest: it means the head. Shang means lofty, important. Feng is what is current, style. Hua is splendour, what is precious. Together they say that what sits above the head must show the utmost bearing and dignity. … I know well that a hat is small, yet it sits on top — and that alone destines its high standing.',
@@ -344,9 +354,12 @@ const CONTENT = {
       ],
       forthcoming: {
         eyebrow: 'Translation',
-        kicker: 'Carried into English',
-        title: 'DAO',
-        subtitle: '《道德经》· Chapters 1–81, Chinese and English, with Keys to Dao',
+        kicker: 'Carried into English · launched in Europe, Paris, 2026',
+        title: 'Dao,',
+        title2: 'the Greatest Gift',
+        subtitle: '《道——至上之礼》· The Dao De Jing, chapters 1–81, with Keys to Dao',
+        launch: 'Launched in Europe in Paris during Paris Fashion Week 2026, alongside 101 Hats — Xinhua and China Daily, 9 October 2026.',
+        coverEyebrow: 'Dao, the Greatest Gift',
         body: ['I never imagined that one day I would devote myself to translating Dao De Jing. I am neither an English major nor a professional translator. My journey began with nothing more than curiosity. More than a decade ago, I bought Stephen Mitchell’s English rendition of Dao De Jing. I read it casually, never imagining that this seemingly insignificant encounter would one day grow into one of the greatest challenges of my life.',
                'On the evening of May 6, 2024, I said to my wife — who is fluent in both Japanese and English — “I’ve decided to translate Dao De Jing.” She remained silent for a few seconds before asking, “How long do you think it will take?” “Five years,” I replied. That very night, I began.'],
         source: 'From the preface, “Encounter with Dao” · Chapters 1–81 with Keys to Dao',
@@ -360,11 +373,16 @@ const CONTENT = {
       eyebrow: '出版著作',
       number: '03 / 书作',
       heading: '一座「<em>帽饰</em>」的纸上博物馆。',
-      legend: '著作与主编七部，另将两部古籍带入英文——从厄瓜多尔高原到帽缘的哲学。',
+      legend: '著作、主编与策划八部，另将两部古籍带入英文——从厄瓜多尔高原到帽缘的哲学。',
       backLabel: '返回',
       seriesLabel: '著作',
       chaptersLabel: '目录',
       items: [
+        { t: '《101 Hats》', sub: 'The Best in Modern Millinery', meta: '孙建华 策划 · 南通市富美帽饰博物馆', src: 'assets/books/101hats.webp', publisher: 'ACC Art Books · ISBN 9781788843812',
+          tagline: '20 个国家、72 位设计师的 101 顶帽子。',
+          body: ['在孙建华看来，收藏不只是留住过去，也是为未来收下今天的设计。2023 年起，他向世界各地仍在创作的帽饰设计师征集作品，在斯蒂芬·琼斯等设计师的支持下，历时近两年完成。全书收录 20 个国家 72 位设计师的作品，Stephen Jones、《The Hat Magazine》主编 Elly Stemerdink 与中央圣马丁的 Roger Tredre 作序。',
+                 '2026 年 9 月 20 日，本书在南通第五届「920帽饰嘉年华」全球首发；巴黎时装周期间又在巴黎欧洲首发，书中 13 位设计师到场，获颁富美帽饰博物馆收藏证书。'],
+          source: '—— 据出版社书目介绍（ACC Art Books，书目页出版日 2027 年 2 月 2 日）及扬子晚报（2026 年 9 月 21 日）、新华社与中国日报（2026 年 10 月 9 日）报道' },
         { t: '《顶尚风华》', sub: 'Unveiling Crowned Elegance', meta: '孙建华 编', src: 'assets/books/dingshang.jpg', year: '2023',
           tagline: '帽子是人类文明开始的标志。',
           body: ['「顶尚风华」四个字，蕴含着深远的含义。其中，「顶」指极至、最高，是头部之谓；「尚」寓意崇高、重要；「风」代表流行、风格；「华」象征华丽、珍贵。「顶尚风华」意味着在头顶之上，必然彰显着极致的风采与尊贵。……我深知，帽饰虽小，却在顶上，天然注定其崇高地位。',
@@ -406,9 +424,12 @@ const CONTENT = {
       ],
       forthcoming: {
         eyebrow: '译著',
-        kicker: '带入英文',
-        title: 'DAO',
-        subtitle: '《道德经》· 一至八十一章 中英对照，附「道之钥」',
+        kicker: '带入英文 · 2026 年巴黎欧洲首发',
+        title: 'Dao,',
+        title2: 'the Greatest Gift',
+        subtitle: '《道——至上之礼》·《道德经》一至八十一章，附「道之钥」',
+        launch: '2026 年巴黎时装周期间，与《101 Hats》同场在巴黎欧洲首发（据新华社、中国日报 2026 年 10 月 9 日报道）。',
+        coverEyebrow: '道——至上之礼',
         body: ['我并非英语专业出身，也从未设想过，有一天自己会去翻译《道德经》。我对《道德经》英语版的兴趣，最初只是出于好奇。十多年前，我买过一本斯蒂芬·米切尔的英文译本，当时只是随手翻阅，从未想到，这一次微小的相遇，竟会在多年之后，发展为我生命中的一次全新挑战。',
                '2024 年 5 月 6 日晚，我对妻子说——她精通日语和英语——我决定翻译《道德经》。她沉默了几秒，问我：「你打算用多长时间？」「五年。」我回答。那天夜里，我便正式开始了。'],
         source: '—— 前言「与道相遇」 · 一至八十一章，附「道之钥」',

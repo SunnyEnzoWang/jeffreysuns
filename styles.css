@@ -2399,10 +2399,13 @@ section {
 
 .dao-body + .dao-body { margin-top: 1em; }
 .dao-source { color: rgba(244,240,232,.5); }
+/* 2026-10-10 道德经英译已出版:书名 Dao, the Greatest Gift 拆两行,第二行小一号斜体;首发说明用 po-source 的等宽小字 */
+.dao-title-2 { display: block; font-size: 0.42em; font-style: italic; line-height: 1.1; letter-spacing: -0.01em; margin-top: 0.12em; }
+.dao-launch { margin: -12px 0 26px; color: rgba(244,240,232,.55); line-height: 1.7; max-width: 56ch; }
 
-/* ---------- 920 帽子节:暗场舞台上的预热 ----------
+/* ---------- 920:暗场舞台(2026-10-10 起为第五届回顾) ----------
    底图 = 2023 年第四届现场(剪影、无正脸)。数字 920 用 Cormorant 细体放到版心那么大,
-   倒计时、历届与联络分三栏;手机上叠成一栏。 */
+   回顾、历届与联络分三栏;手机上叠成一栏。 */
 .festival { position: relative; padding: clamp(80px, 12vw, 140px) 0; background: var(--ink); color: var(--paper); overflow: hidden; }
 .festival-bg { position: absolute; inset: 0; z-index: 0; }
 .festival-bg img { width: 100%; height: 100%; object-fit: cover; opacity: .55; filter: saturate(.55) contrast(1.05); }
