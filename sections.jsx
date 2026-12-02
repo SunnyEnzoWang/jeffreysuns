@@ -942,6 +942,24 @@ function Press({ lang }) {
               </div>
             </li>))}
         </ol>
+        {p.releases && p.releases.length > 0 && (
+          <div className="press-releases" id="releases">
+            <h3 className="press-sub">{p.releasesHeading}</h3>
+            <p className="press-lede press-lede-sub">{p.releasesLede}</p>
+            <ol className="press-list">
+              {p.releases.map(it => (
+                <li className="press-item" key={it.url}>
+                  <div className="press-meta"><span>{it.date}</span><span className="press-lang">{it.langLabel}</span></div>
+                  <div className="press-body">
+                    <div className="press-outlet">{it.outlet}</div>
+                    <a className="press-title" href={it.url} target="_blank" rel="noopener noreferrer" lang={it.lang === 'zh' ? 'zh-CN' : 'en'}>
+                      {it.title}<span aria-hidden="true"> ↗</span>
+                    </a>
+                    <p className="press-note">{it.note}</p>
+                  </div>
+                </li>))}
+            </ol>
+          </div>)}
       </div>
     </section>);
 }
