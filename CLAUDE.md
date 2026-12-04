@@ -34,6 +34,19 @@
 └── assets/             # 图片(全 WebP)+ favicon(5 尺寸)+ PDF 简历
 ```
 
+## /connect 数字名片(2026-12-04 上线)
+
+`connect.html` → https://jeffreysuns.com/connect ,孙建华的「Digital Identity / 数字名片」单页(A 暗场肖像版)。
+
+- **和主站技术栈不同**:纯静态 HTML+CSS+少量原生 JS,**不加载 React/Babel/任何 CDN/网络字体**,为的是国内和微信里秒开。别把它改成 jsx,也别往里加外链脚本。
+- **路径永远不改**:实体名片、二维码、以后的 NFC 都指向 `https://jeffreysuns.com/connect?src=<渠道>`(qr / card / event / share …)。
+- 语言:`?lang=` > 本机记住的选择(localStorage `js-connect-lang`)> 手机系统语言。卡片链接会带上 `?lang=` 去主站和博物馆站(主站 app.jsx 认 `?lang=`,并在带 `#锚点` 打开时跳到对应区块)。
+- 素材在 `assets/connect/`:肖像/博物馆/非遗图(WebP)、中英两份 vCard(`jeffrey-sun.vcf` / `sun-jianhua.vcf`,内嵌头像)、页面二维码 `qr.png`。**全部由 `D:\桌面\官网双站\孙董数字身份\make_connect_assets.py` 生成**,改联系方式就改脚本重跑;交给用户的印刷用二维码在同目录 `二维码\`。
+- `_headers` 给两份 .vcf 设 `Content-Type: text/vcard`。
+- vCard 和页面上**只放邮箱**(用户 2026-12-04 定);电话、微信号未经同意不加。
+- 企业官网卡 `#card-foremost` 先 `hidden`:用户说官网以后要放,链哪个等新企业官网定;打开时去掉 `hidden` 并填 href。
+- 文案全部来自本站 data.jsx / JSON-LD 和博物馆站已核过的口径;「媒体报道」卡只列媒体名,报道栏更新时一般不用动它。
+
 ## 关键约定(改代码前必读)
 
 1. **全局作用域共享**:jsx 之间不用 import/export。组件定义后通过 `Object.assign(window, {...})` 或直接全局函数暴露。新增组件要沿用这个模式,否则其他文件引用不到。

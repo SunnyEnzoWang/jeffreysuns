@@ -6,8 +6,13 @@ const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
   "displayFont": "Cormorant Garamond"
 }/*EDITMODE-END*/;
 
+// ?lang=zh / ?lang=en in the address picks the language on arrival (links from /connect carry it).
+const URL_LANG = (() => {
+  try { const q = new URLSearchParams(location.search).get('lang'); return q === 'zh' || q === 'en' ? q : null; } catch (e) { return null; }
+})();
+
 function App() {
-  const [tweaks, setTweak] = useTweaks(TWEAK_DEFAULTS);
+  const [tweaks, setTweak] = useTweaks(URL_LANG ? { ...TWEAK_DEFAULTS, lang: URL_LANG } : TWEAK_DEFAULTS);
   const [lang, setLangState] = useState(tweaks.lang || 'en');
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('about');
@@ -25,6 +30,29 @@ function App() {
     setTweak('lang', l);
     document.documentElement.lang = l === 'zh' ? 'zh' : 'en';
   };
+
+  // Arriving with #books, #press etc.: the sections only exist after React renders, so the browser's
+  // own jump finds nothing. Jump once after render, and again once images above have taken their
+  // height — unless the visitor has already scrolled.
+  useEffect(() => {
+    document.documentElement.lang = lang === 'zh' ? 'zh' : 'en';
+    const id = decodeURIComponent((location.hash || '').slice(1));
+    if (!id) return;
+    let landed = null;
+    const go = () => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      if (landed !== null && Math.abs(window.scrollY - landed) > 40) return;
+      const root = document.documentElement;
+      const prev = root.style.scrollBehavior;
+      root.style.scrollBehavior = 'auto';
+      el.scrollIntoView();
+      root.style.scrollBehavior = prev;
+      landed = window.scrollY;
+    };
+    const timers = [setTimeout(go, 50), setTimeout(go, 900)];
+    return () => timers.forEach(clearTimeout);
+  }, []);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 80);

@@ -1,0 +1,6 @@
+# Cloudflare Pages response headers.
+# vCards behind the Save contact button on /connect: served as contact files so phones offer to add them.
+/assets/connect/jeffrey-sun.vcf
+  Content-Type: text/vcard; charset=utf-8
+/assets/connect/sun-jianhua.vcf
+  Content-Type: text/vcard; charset=utf-8
